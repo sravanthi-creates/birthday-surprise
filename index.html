@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Birthday Surprise 🎂</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- First Screen -->
+<h2 id="startText">Hey Beautiful 💖</h2>
+
+<button id="startBtn" onclick="showSurprise()">
+Don’t click… seriously 😏
+</button>
+
+<!-- Hidden Birthday Content -->
+<div id="content">
+
+<h1>🎂 Happy Birthday 🎉</h1>
+
+<h2 id="nameText"></h2>
+
+<p class="quote">
+"May your day be filled with love, laughter, and endless happiness ✨"
+</p>
+
+<img src="birthday.gif">
+
+<h3 id="fromText"></h3>
+
+</div>
+
+</div>
+
+<script>
+
+function showSurprise(){
+
+alert("I knew you would click 😂")
+
+let to = "Bindu"
+let from = "Sravanthi"
+
+// hide first screen
+document.getElementById("startText").style.display = "none"
+document.getElementById("startBtn").style.display = "none"
+
+// show content
+document.getElementById("content").style.display = "block"
+
+// set values
+document.getElementById("nameText").innerText = to
+document.getElementById("fromText").innerText = "From: " + from
+
+}
+
+</script>
+
+</body>
+
+</html>
